@@ -1,0 +1,14 @@
+
+[workspace]
+resolver = "3"
+members = [
+    "crates/rustkv-core",
+    "crates/rustkv-storage",
+    "crates/rustkv-network",
+    "crates/rustkv-server",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
